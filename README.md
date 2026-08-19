@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Khader 👋
 
-<!--
-**Khader1jeries/Khader1jeries** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer focused on building complete web applications from development to deployment.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Angular
+- TypeScript
+- JavaScript
+- NestJS / Node.js
+- SQL / PostgreSQL
+- HTML / CSS / Tailwind CSS
+- Git & GitHub
+- Linux / Nginx / VPS deployment
+
+### 🚀 What I'm working on
+
+- Building production-ready full-stack applications
+- Improving my backend, database, testing, DevOps, and deployment skills
+
+### 📫 Contact
+
+- LinkedIn: https://www.linkedin.com/in/khader-jeries
+- Email: khader.jeryes.work@gmail.com
